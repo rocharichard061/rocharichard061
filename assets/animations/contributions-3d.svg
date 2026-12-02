@@ -235,7 +235,9 @@
   <path d="M751 164l3-6v10l-3 6z" fill="#1E3A5F"/>
   <path d="M745 158h9l-3 6h-9z" fill="#24558E"/>
   <path d="M759 168h9l-3 6h-9z" fill="#18181B"/>
-  <path d="M773 168h9l-3 6h-9z" fill="#18181B"/>
+  <path d="M770 164h9v10h-9z" fill="#24558E"/>
+  <path d="M779 164l3-6v10l-3 6z" fill="#1E3A5F"/>
+  <path d="M773 158h9l-3 6h-9z" fill="#24558E"/>
   <path d="M41 180h9l-3 6h-9z" fill="#18181B"/>
   <path d="M55 180h9l-3 6h-9z" fill="#18181B"/>
   <path d="M69 180h9l-3 6h-9z" fill="#18181B"/>

@@ -169,6 +169,6 @@
   <rect x="768" y="85" width="12" height="12" rx="2" fill="#18181B"/>
   <rect x="768" y="104" width="12" height="12" rx="2" fill="#3B82F6"/>
   <rect x="768" y="123" width="12" height="12" rx="2" fill="#18181B"/>
-  <rect x="768" y="142" width="12" height="12" rx="2" fill="#18181B"/>
+  <rect x="768" y="142" width="12" height="12" rx="2" fill="#24558E"/>
   <path class="snake" d="M39 91L39 205L74 205L74 91L109 91L109 205L144 205L144 91L179 91L179 205L214 205L214 91L249 91L249 205L284 205L284 91L319 91L319 205L354 205L354 91L389 91L389 205L424 205L424 91L459 91L459 205L494 205L494 91L529 91L529 205L564 205L564 91L599 91L599 205L634 205L634 91L669 91L669 205L704 205L704 91L739 91L739 205L774 205L774 91" pathLength="1000" fill="none" stroke="#10B981" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="29 1000" stroke-dashoffset="0"/>
 </svg>
