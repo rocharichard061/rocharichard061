@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="206" viewBox="0 0 840 206" role="img" aria-labelledby="title desc">
+  <title id="title">Richard Rocha</title>
+  <desc id="desc">Software Engineering Student | Java Back-end | FDE Aspirant. Building reliable software. Solving real problems. Toledo, PR — Brazil. Open to opportunities.</desc>
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="838" height="204" rx="13"/></clipPath>
+    <radialGradient id="emerald" cx="100%" cy="18%" r="68%">
+      <stop stop-color="#10B981" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue" cx="74%" cy="111%" r="61%">
+      <stop stop-color="#3B82F6" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#142230"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="trace">
+      <stop stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#3B82F6" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="205" rx="13.5" fill="#0D1117" stroke="#30363D"/>
+  <g clip-path="url(#frame)">
+    <path d="M520 0H840V206H520Z" fill="url(#emerald)"/>
+    <path d="M492 0H840V206H492Z" fill="url(#blue)"/>
+  </g>
+  <g id="workstation" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M557 174h246" stroke="url(#trace)"/>
+    <g stroke="#3B82F6" stroke-width="1.4">
+      <rect x="586" y="53" width="94" height="69" rx="8" fill="#0D1117" stroke-opacity=".64"/>
+      <path d="M586 71h94" opacity=".4"/>
+      <path d="M597 85h31m-31 10h17m-17 10h25" opacity=".62"/>
+      <path d="M596 62h.1m7 0h.1m7 0h.1" stroke-width="3" opacity=".65"/>
+    </g>
+    <g transform="translate(753 68)" stroke="#10B981" stroke-width="1.8">
+      <path d="M-6-30H6l1.5 6.8 5.5 2.3 5.9-3.8 8.8 8.7-3.8 6 2.2 5.5 6.9 1.4V9l-6.9 1.5-2.2 5.5 3.8 5.9-8.8 8.8-5.9-3.8-5.5 2.2L6 36H-6l-1.5-6.9-5.5-2.2-5.9 3.8-8.8-8.8 3.8-5.9-2.2-5.5L-33 9V-3.1l6.9-1.4 2.2-5.5-3.8-6 8.8-8.7 5.9 3.8 5.5-2.3z" fill="#0D1117" fill-opacity=".6"/>
+      <circle cy="3" r="14" opacity=".83"/>
+    </g>
+    <path d="M621 166l18-73q2-8 10-8h106q9 0 7 9l-17 72z" fill="url(#glass)" stroke="#3B82F6" stroke-width="1.7"/>
+    <path d="M624 159l17-64q2-7 9-7h103" stroke="#F0F6FC" stroke-opacity=".14"/>
+    <path d="M598 167h149l-3 4q-3 4-9 4H610q-7 0-12-4z" fill="#10151C" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M662 166h28" stroke="#F0F6FC" stroke-opacity=".38" stroke-width="1.6"/>
+    <path d="m679 116-10 10 10 10m27-20 10 10-10 10m-7-28-12 35" stroke="#3B82F6" stroke-width="3"/>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+    <text x="31" y="67" fill="#F0F6FC" font-size="44" font-weight="700" letter-spacing="-1.6">Richard Rocha</text>
+    <text x="33" y="96" fill="#F0F6FC" font-size="16" font-weight="600">Software Engineering Student | Java Back-end | FDE Aspirant</text>
+    <text x="33" y="124" fill="#8B949E" font-size="16">Building reliable software. Solving real problems.</text>
+    <g font-size="13" fill="#F0F6FC">
+      <rect x="32.5" y="146.5" width="164" height="31" rx="15.5" fill="#10151C" stroke="#30363D"/>
+      <path d="M62 160c0 4-5.5 9-5.5 9s-5.5-5-5.5-9a5.5 5.5 0 0 1 11 0Z" fill="none" stroke="#8B949E" stroke-width="1.2"/>
+      <circle cx="56.5" cy="160" r="1.5" fill="#8B949E"/>
+      <text x="69" y="167">Toledo, PR — Brazil</text>
+      <rect x="209.5" y="146.5" width="190" height="31" rx="15.5" fill="#10151C" stroke="#30363D"/>
+      <circle cx="231" cy="162" r="4" fill="#10B981"/>
+      <text x="244" y="167">Open to opportunities</text>
+    </g>
+  </g>
+</svg>

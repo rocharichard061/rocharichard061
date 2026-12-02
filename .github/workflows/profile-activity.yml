@@ -1,14 +1,7 @@
 name: Refresh profile activity
 
 on:
-  schedule:
-    - cron: '37 9 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/scripts/update_activity.py'
-      - '.github/workflows/profile-activity.yml'
 
 permissions:
   contents: write
