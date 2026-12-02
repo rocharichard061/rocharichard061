@@ -67,7 +67,7 @@ The [account domain](https://github.com/rocharichard061/minibank-api/blob/main/s
 
 ## GitHub activity
 
-[![Public GitHub contribution calendar, with total contributions and active days over the last 30 days](assets/animations/contributions.svg)](https://github.com/rocharichard061#contributions)
+[![Public GitHub contribution calendar, with total contributions and active days over the last 30 days](assets/animations/contributions.svg)](https://github.com/rocharichard061#js-contribution-activity-description)
 
 ![GitHub language breakdown by source bytes across owned, public project repositories](assets/animations/languages.svg)
 
@@ -80,4 +80,4 @@ The [account domain](https://github.com/rocharichard061/minibank-api/blob/main/s
 
 </details>
 
-The cards refresh daily from the [public contribution calendar](https://github.com/rocharichard061#contributions) and GitHub’s [repository languages API](https://docs.github.com/en/rest/repos/repos#list-repository-languages). Language shares are based on source bytes from my public projects, excluding forks, archived repositories and this profile.
+The cards refresh daily from the [public contribution calendar](https://github.com/rocharichard061#js-contribution-activity-description) and GitHub’s [repository languages API](https://docs.github.com/en/rest/repos/repos#list-repository-languages). Language shares are based on source bytes from my public projects, excluding forks, archived repositories and this profile.
