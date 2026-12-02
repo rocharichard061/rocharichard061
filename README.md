@@ -1,99 +1,83 @@
-<div align="center">
+<img src="assets/banners/obsidian-engineering.svg" width="840" alt="Richard Rocha. Java Back-end, AI-Driven Engineering, FDE Aspirant. Building reliable software. Solving real problems. Software Engineering student in Toledo, PR, Brazil. Open to opportunities.">
 
-<img src="assets/hero.svg" alt="Richard Rocha, Desenvolvedor Back-end Java" width="640">
+[![Connect on LinkedIn](assets/icons/contact-linkedin.svg)](https://www.linkedin.com/in/richard-rocha2/) [![Richard Rocha on GitHub](assets/icons/contact-github.svg)](https://github.com/rocharichard061) [![Visit the personal portfolio](assets/icons/contact-portfolio.svg)](https://portfolio-ashen-iota-23.vercel.app/)
 
-<br>
+## About me
 
-**Estudante de Engenharia de Software. Construo back-ends em Java com Spring Boot e PostgreSQL.**
+I study Software Engineering in Toledo, Brazil, and focus on Java back-end development. In MiniBank, I’m building the foundation for a Spring Boot REST API, starting with the account model, balance rules and a PostgreSQL schema. I want the rules to be easy to read in Java, test in isolation and enforce in the database where appropriate.
 
-[LinkedIn](https://www.linkedin.com/in/richard-rocha2/) &nbsp;|&nbsp; [Projeto em destaque](#projeto-em-destaque) &nbsp;|&nbsp; [Stack](#stack)
+I use AI coding agents to explore implementation options and review my reasoning against the code. I’m also studying software architecture, automation and distributed systems. Forward Deployed Engineering is a career direction for me because it brings product discovery and software delivery together. I want to understand what a team is trying to accomplish before deciding what to build.
 
-</div>
+```java
+record Profile(
+    String name,
+    String focus,
+    String goal
+) {
+    static Profile richard() {
+        return new Profile(
+            "Richard Rocha",
+            "Java back-end",
+            "FDE aspirant"
+        );
+    }
+}
+```
 
-<br>
+## Featured projects
 
-## Stack
+### MiniBank API
 
-<div align="center">
+[![MiniBank API illustration showing the Java account entity and PostgreSQL schema](assets/projects/minibank.svg)](https://github.com/rocharichard061/minibank-api)
 
-<sub><b>BACK-END</b></sub><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="50" height="50" alt="Java" title="Java"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" width="50" height="50" alt="Spring Boot" title="Spring Boot"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/hibernate/hibernate-original.svg" width="50" height="50" alt="Hibernate" title="Hibernate"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/maven/maven-original.svg" width="50" height="50" alt="Maven" title="Maven">
+A digital wallet back-end that models account balances and checks whether a deposit or withdrawal is valid.
 
-<br>
+- **Engineering** · A JPA account entity enforces monetary precision and sufficient funds. Flyway defines the PostgreSQL schema with balance constraints and a case-insensitive unique email index. JUnit and Testcontainers cover domain behavior and repository persistence.
+- **Stack** · Java 21, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, Flyway, Maven and Docker Compose.
+- **Status** · In development. The account model, request validation DTO, response mapping and persistence are implemented. HTTP handlers and service-layer orchestration are pending.
 
-<sub><b>DADOS E APIs</b></sub><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="50" height="50" alt="PostgreSQL" title="PostgreSQL"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/swagger/swagger-original.svg" width="50" height="50" alt="Swagger" title="Swagger"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="50" height="50" alt="Postman" title="Postman">
+[View the MiniBank API source](https://github.com/rocharichard061/minibank-api)
 
-<br>
+### Personal Portfolio
 
-<sub><b>FERRAMENTAS</b></sub><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="50" height="50" alt="Git" title="Git"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="50" height="50" alt="Docker" title="Docker"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="50" height="50" alt="Linux" title="Linux"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/intellij/intellij-original.svg" width="50" height="50" alt="IntelliJ IDEA" title="IntelliJ IDEA">
+[![Personal Portfolio illustration showing a project overview and mobile prototype](assets/projects/portfolio.svg)](https://portfolio-ashen-iota-23.vercel.app/)
 
-<br>
+A Portuguese-language portfolio that makes the project work easier to explore, with a dedicated MiniBank case study and a mobile interface prototype.
 
-<sub><b>FRONT-END</b></sub><br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="50" height="50" alt="HTML" title="HTML"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="50" height="50" alt="CSS" title="CSS"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript" title="JavaScript"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="50" height="50" alt="TypeScript" title="TypeScript"> &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="50" height="50" alt="React" title="React">
+- **Engineering** · Typed project data feeds the site, React Router handles project and biography routes, and Motion respects the visitor’s reduced-motion preference. The static site includes Playwright checks.
+- **Stack** · React, TypeScript, Vite, CSS, Motion and Playwright.
+- **Status** · Published on Vercel as a static site. The MiniBank prototype is a visual preview. The site runs independently of the back-end.
 
-</div>
+[View the portfolio source](https://github.com/rocharichard061/Portfolio) · [Explore the MiniBank case study](https://portfolio-ashen-iota-23.vercel.app/works/minibank)
 
-<br>
+## Architecture showcase
 
-## Sobre mim
+![MiniBank implementation map. Conta maps to ContaResponse via ContaMapper. ContaRepository persists Conta in PostgreSQL using JPA and Hibernate. Flyway manages the contas schema.](assets/architecture/minibank-current.svg)
 
-Estudo Engenharia de Software e me especializo em back-end com Java. Meu dia a dia de estudo é construir: modelar um domínio, expô-lo por uma API REST com Spring Boot, persistir os dados em PostgreSQL e documentar e testar os endpoints com Swagger e Postman. Versiono tudo com Git e uso Docker para manter o ambiente reproduzível.
+The [account domain](https://github.com/rocharichard061/minibank-api/blob/main/src/main/java/com/minibank/api/domain/Conta.java) owns balance rules and uses `BigDecimal` for monetary values. The [repository](https://github.com/rocharichard061/minibank-api/blob/main/src/main/java/com/minibank/api/repository/ContaRepository.java) handles account persistence and email lookup via Spring Data JPA. The [first migration](https://github.com/rocharichard061/minibank-api/blob/main/src/main/resources/db/migration/V1__create_contas.sql) enforces database constraints on balance, account holder and email.
 
-Escrevo código pensando em quem vai manter: responsabilidades separadas, regras de negócio isoladas e dados consistentes. É por isso que testes automatizados, segurança e arquitetura são os próximos assuntos da minha lista.
+## Technology stack
 
-<br>
+- **Back-end** · <img src="assets/icons/java.svg" width="18" height="18" alt="Java"> <img src="assets/icons/spring.svg" width="18" height="18" alt="Spring"> <img src="assets/icons/hibernate.svg" width="18" height="18" alt="Hibernate"> <img src="assets/icons/maven.svg" width="18" height="18" alt="Maven"> Java, Spring Boot, Spring Data JPA, Hibernate and Maven.
+- **Database & APIs** · <img src="assets/icons/postgresql.svg" width="18" height="18" alt="PostgreSQL"> PostgreSQL, SQL and Flyway in MiniBank. <img src="assets/icons/swagger.svg" width="18" height="18" alt="Swagger"> <img src="assets/icons/postman.svg" width="18" height="18" alt="Postman"> Swagger and Postman for API practice.
+- **Infrastructure & DevOps** · <img src="assets/icons/git.svg" width="18" height="18" alt="Git"> <img src="assets/icons/docker.svg" width="18" height="18" alt="Docker"> <img src="assets/icons/linux.svg" width="18" height="18" alt="Linux"> Git and GitHub for versioning, Docker Compose for PostgreSQL, and Linux as my development environment.
+- **Front-end** · <img src="assets/icons/html5.svg" width="18" height="18" alt="HTML"> <img src="assets/icons/css3.svg" width="18" height="18" alt="CSS"> <img src="assets/icons/javascript.svg" width="18" height="18" alt="JavaScript"> <img src="assets/icons/typescript.svg" width="18" height="18" alt="TypeScript"> <img src="assets/icons/react.svg" width="18" height="18" alt="React"> HTML, CSS, JavaScript, TypeScript and React in the portfolio.
+- **AI & Engineering** · AI-assisted development, AI coding agents and prompt engineering in my development workflow.
+- **Currently learning** · Spring Security, Mockito, AWS and software architecture. I’m deepening my JUnit practice through MiniBank and GitHub Actions through this profile.
 
-## Projeto em destaque
+## GitHub activity
 
-<div align="center">
-<a href="https://github.com/rocharichard061/minibank"><img src="assets/minibank.svg" alt="MiniBank: back-end Java com domínio bancário, arquitetura em camadas" width="520"></a>
-</div>
+[![Public GitHub contribution calendar, with total contributions and active days over the last 30 days](assets/animations/contributions.svg)](https://github.com/rocharichard061#contributions)
 
-<br>
+![GitHub language breakdown by source bytes across owned, public project repositories](assets/animations/languages.svg)
 
-| | |
-| --- | --- |
-| **Projeto** | [MiniBank](https://github.com/rocharichard061/minibank) |
-| **Problema** | Representar contas e operações financeiras com regras de negócio claras e dados consistentes |
-| **Stack** | Java, Spring Boot, PostgreSQL, Maven |
-| **Conceitos aplicados** | Modelagem de domínio, regras de negócio, validação, persistência, API REST |
-| **Código** | [github.com/rocharichard061/minibank](https://github.com/rocharichard061/minibank) |
+<details>
+<summary>Explore the 3D contribution graph and snake animation</summary>
 
-<br>
+![3D contribution calendar. Taller columns indicate more contributions on a given day.](assets/animations/contributions-3d.svg)
 
-## Como eu trabalho
+![A snake travels through the last 22 weeks of the public contribution calendar.](assets/animations/snake.svg)
 
-| Princípio | Como aplico |
-| --- | --- |
-| Modelagem de domínio clara | As classes e tabelas levam o nome do negócio, não da tecnologia |
-| Separação de responsabilidades | Controller recebe HTTP, service concentra regras, repository acessa dados |
-| Integridade dos dados | Validação na aplicação e constraints no banco |
-| Código sustentável | Unidades pequenas, nomes diretos, mudanças localizadas |
-| API documentada | Endpoints descritos no Swagger e testados no Postman |
-| Evolução contínua | Cada projeto novo resolve uma lacuna do anterior |
+</details>
 
-<br>
-
-## Roadmap técnico 2027
-
-| Em prática | Em aprofundamento |
-| --- | --- |
-| Java, Spring Boot, Spring Data JPA | JUnit 5 e Mockito |
-| PostgreSQL e modelagem relacional | Spring Security |
-| APIs REST com Swagger e Postman | CI/CD com GitHub Actions |
-| Git, Docker, Linux | Arquitetura de software |
-
-<br>
-
-## Vamos conversar
-
-Procuro minha primeira oportunidade como desenvolvedor back-end Java, em um time onde eu possa evoluir com bons engenheiros e entregar desde o início. Se você é desenvolvedor, tech lead ou recrutador técnico, vou gostar de conversar e de receber feedback sobre meu código.
-
-<div align="center">
-
-[LinkedIn](https://www.linkedin.com/in/richard-rocha2/) &nbsp;|&nbsp; [GitHub](https://github.com/rocharichard061)
-
-</div>
+The cards refresh daily from the [public contribution calendar](https://github.com/rocharichard061#contributions) and GitHub’s [repository languages API](https://docs.github.com/en/rest/repos/repos#list-repository-languages). Language shares are based on source bytes from my public projects, excluding forks, archived repositories and this profile.

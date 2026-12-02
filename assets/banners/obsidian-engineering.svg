@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="336" viewBox="0 0 840 336" role="img" aria-labelledby="title desc">
+  <title id="title">Richard Rocha. Java Back-end | AI-Driven Engineering | FDE Aspirant</title>
+  <desc id="desc">Building reliable software. Solving real problems. Toledo, PR — Brazil. Software Engineering. Open to opportunities. An abstract network links software, models and data.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0v22" stroke="#27272A" stroke-width=".7" fill="none"/>
+    </pattern>
+    <radialGradient id="falloff">
+      <stop offset=".45" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <mask id="grid-mask">
+      <ellipse cx="682" cy="133" rx="167" ry="142" fill="url(#falloff)"/>
+    </mask>
+    <path id="bus" d="M576 104h48l20 20h41m-109 60h48l20-20h41m43-40h23l20-20h28m-71 60h23l20 20h28"/>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", Consolas, monospace; letter-spacing: 1px; }
+    .signal { stroke-dasharray: 10 210; }
+    @media (max-width: 560px) {
+      .wide { display: none; }
+      .compact { display: inline; }
+      .system { opacity: .48; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .name { animation: reveal 1s ease-out both; }
+      .signal { animation: flow 4.8s linear; }
+      .pulse { animation: pulse 2.4s ease-in-out 2; }
+    }
+    @keyframes reveal { from { opacity: .72; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -220; } }
+    @keyframes pulse { 50% { opacity: .5; } }
+  </style>
+  <rect x=".5" y=".5" width="839" height="335" rx="20" fill="#09090B" stroke="#27272A"/>
+  <path d="M24 1h74" stroke="#3B82F6" stroke-width="2"/>
+  <g class="system" fill="none">
+    <path d="M520 12h310v245H520z" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <path d="M692 41h30l78 78v50l-78 78h-30l-78-78v-50z" stroke="#27272A" stroke-dasharray="3 5"/>
+    <path d="M707 50v44m0 101v44M557 144h91m119 0h54" stroke="#27272A"/>
+    <use href="#bus" stroke="#3B82F6" opacity=".52"/>
+    <use class="signal" href="#bus" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" opacity=".88"/>
+    <g fill="#18181B" stroke="#3B82F6">
+      <rect x="554" y="93" width="22" height="22" rx="5"/>
+      <rect x="554" y="173" width="22" height="22" rx="5"/>
+      <rect x="791" y="93" width="16" height="22" rx="4"/>
+      <rect x="791" y="173" width="16" height="22" rx="4"/>
+    </g>
+    <path d="m559 100 4 4-4 4m6 0h5m-10 74h10m-10 4h10m224-84h10m-10 80h10" stroke="#A1A1AA" stroke-linecap="round"/>
+    <rect x="673" y="111" width="68" height="66" rx="14" fill="#09090B" stroke="#27272A"/>
+    <rect x="685" y="123" width="44" height="42" rx="8" fill="#18181B" stroke="#3B82F6"/>
+    <path d="m697 151 10-14 10 14h-20z" stroke="#3B82F6"/>
+    <path d="M692 123v-6m15 6v-6m15 6v-6m-30 48v6m15-6v6m15-6v6" stroke="#3B82F6" opacity=".55"/>
+    <g fill="#3B82F6"><circle cx="697" cy="151" r="2"/><circle cx="717" cy="151" r="2"/></g>
+    <circle class="pulse" cx="707" cy="137" r="3" fill="#10B981"/>
+    <circle cx="644" cy="124" r="2.5" fill="#3B82F6"/>
+    <circle cx="751" cy="164" r="2.5" fill="#3B82F6"/>
+  </g>
+  <g class="wide">
+    <text class="name" x="40" y="119" fill="#FAFAFA" font-size="70" font-weight="700" letter-spacing="-3.8">Richard Rocha.</text>
+    <text x="43" y="162" fill="#FAFAFA" font-size="20" font-weight="600">Java Back-end | AI-Driven Engineering | FDE Aspirant</text>
+    <text x="43" y="209" fill="#A1A1AA" font-size="22">Building reliable software. Solving real problems.</text>
+    <path d="M42 265h756" stroke="#27272A"/>
+    <g class="mono" font-size="14" fill="#A1A1AA">
+      <text x="43" y="300">Toledo, PR — Brazil</text>
+      <text x="307" y="300">Software Engineering</text>
+      <circle class="pulse" cx="594" cy="295" r="4" fill="#10B981"/>
+      <text x="608" y="300" fill="#FAFAFA">Open to opportunities</text>
+    </g>
+  </g>
+  <g class="compact" display="none">
+    <text class="name" x="38" y="99" fill="#FAFAFA" font-size="84" font-weight="700" letter-spacing="-4">Richard Rocha.</text>
+    <path d="M37 114h765v126H37z" fill="#09090B" opacity=".82"/>
+    <text x="42" y="149" fill="#FAFAFA" font-size="35" font-weight="600">
+      <tspan x="42">Java Back-end | AI-Driven Engineering</tspan>
+      <tspan x="42" dy="38">FDE Aspirant</tspan>
+    </text>
+    <text x="42" y="229" fill="#A1A1AA" font-size="33">Building reliable software. Solving real problems.</text>
+    <path d="M42 249h756" stroke="#27272A"/>
+    <g fill="#A1A1AA" font-size="27">
+      <text x="42" y="283">Toledo, PR — Brazil</text>
+      <text x="42" y="314">Software Engineering</text>
+      <circle class="pulse" cx="507" cy="304" r="6" fill="#10B981"/>
+      <text x="525" y="314" fill="#FAFAFA">Open to opportunities</text>
+    </g>
+  </g>
+</svg>
