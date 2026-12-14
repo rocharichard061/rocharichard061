@@ -68,7 +68,7 @@
 ### 🚀 O que estou construindo
 
 **[⚡ Surge Engine](https://github.com/rocharichard061/surge-engine)** · ![status](https://img.shields.io/badge/status-em_desenvolvimento-F59E0B?style=flat-square)<br>
-Projeto de estudo em **Java 21 puro**, sem frameworks, para consolidar minha base na linguagem antes de partir para o Spring. Um motor de vendas com pedidos, estoque e carteira de clientes construídos do zero, pensado para aguentar milhares de compras simultâneas sem vender o mesmo item duas vezes.
+Projeto de estudo em **Java 21 puro**, sem frameworks, para consolidar minha base na linguagem e aprofundar conceitos como orientação a objetos, modelagem de domínio e concorrência. Um motor de vendas com pedidos, estoque e carteira de clientes construídos do zero, pensado para aguentar milhares de compras simultâneas sem vender o mesmo item duas vezes.
 
 **[💻 Portfolio](https://github.com/rocharichard061/Portfolio)**<br>
 Portfólio pessoal feito com React e TypeScript, com meus projetos e estudos de caso.
