@@ -13,6 +13,15 @@
 
 ---
 
+### 👨‍💻 Sobre mim
+
+- 🔭 Construindo o **Surge Engine**, um motor de vendas em Java puro para praticar concorrência
+- 📚 Estudando testes automatizados, Spring Security e arquitetura de software
+- 🎯 Aberto a estágio e vagas júnior em back-end
+- 💬 Contato pelo [LinkedIn](https://www.linkedin.com/in/richard-rocha2)
+
+---
+
 ### 🛠️ Tecnologias que uso hoje
 
 **Back-end**
