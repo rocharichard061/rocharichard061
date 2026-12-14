@@ -1,7 +1,7 @@
 <h1 align="center">Olá 👋, eu sou o Richard</h1>
 
 <p align="center">
-  <b>Desenvolvedor Back-end Java</b> | Spring Boot · PostgreSQL · Concorrência<br>
+  <b>Engenheiro de Software</b> | Back-end Java · Spring Boot · PostgreSQL · Concorrência<br>
   Estudante do 3º período de Engenharia de Software · Toledo, PR — Brasil 🇧🇷
 </p>
 
