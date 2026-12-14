@@ -1,22 +1,66 @@
-<picture>
-  <source media="(max-width: 1011px)" srcset="assets/banner-mobile.svg">
-  <img src="assets/banner.svg" alt="Richard Rocha. Software Engineering Student, Java Back-end, FDE Aspirant. Building reliable software. Solving real problems. Toledo, PR — Brazil. Open to opportunities.">
-</picture>
+<h1 align="center">Olá 👋, eu sou o Richard</h1>
 
-## Tech Stack
+<p align="center">
+  Estudante de Engenharia de Software em <b>Toledo, PR — Brasil</b> 🇧🇷<br>
+  Desenvolvedor back-end Java em formação, construindo sistemas de alta concorrência em Java puro.
+</p>
 
-<picture>
-  <source media="(max-width: 1011px)" srcset="assets/stack/mobile.svg">
-  <img src="assets/stack/desktop.svg" alt="Java, Spring Boot, PostgreSQL, Docker, Git, GitHub Actions (learning), AWS (learning), React, TypeScript, Linux, AI Engineering, and Software Engineering.">
-</picture>
+<p align="center">
+  <a href="https://www.linkedin.com/in/richard-rocha2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/rocharichard061?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios"></a>
+  <img src="https://img.shields.io/badge/Aberto_a_oportunidades-10B981?style=for-the-badge" alt="Aberto a oportunidades">
+</p>
 
-## Featured Projects
+---
 
-<a href="https://github.com/rocharichard061/minibank-api"><img src="assets/projects/minibank.svg" alt="MiniBank API source. Digital wallet back end in development. Account and balance rules with PostgreSQL. Java, Spring Boot, and PostgreSQL."></a> <a href="https://github.com/rocharichard061/Portfolio"><img src="assets/projects/portfolio.svg" alt="Portfolio source. Personal portfolio featuring projects and a MiniBank case study. React and TypeScript."></a>
+### 🛠️ Tecnologias que uso hoje
 
-## Currently learning
+**Back-end**
 
-<picture>
-  <source media="(max-width: 1011px)" srcset="assets/learning/mobile.svg">
-  <img src="assets/learning/desktop.svg" alt="Currently learning Spring Security, JUnit, Mockito, CI/CD, and Software Architecture.">
-</picture>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven">
+</p>
+
+**Ferramentas e DevOps**
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+</p>
+
+**Front-end**
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
+
+---
+
+### 🌱 Estudando agora
+
+<p>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security">
+  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5">
+  <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" alt="Mockito">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
+</p>
+
+---
+
+### 🚀 O que estou construindo
+
+**[⚡ Surge Engine](https://github.com/rocharichard061/surge-engine)** · ![status](https://img.shields.io/badge/status-em_desenvolvimento-F59E0B?style=flat-square)<br>
+Motor de vendas de alta concorrência em **Java 21 puro**, sem frameworks. Pedidos, estoque e carteira de clientes construídos do zero, pensado para aguentar milhares de compras simultâneas sem vender o mesmo item duas vezes.
+
+**[💻 Portfolio](https://github.com/rocharichard061/Portfolio)**<br>
+Portfólio pessoal feito com React e TypeScript, com meus projetos e estudos de caso.
+
+---
+
+<p align="center"><i>Construindo software confiável, um commit por vez.</i></p>
