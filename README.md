@@ -1,8 +1,8 @@
 <h1 align="center">Olá 👋, eu sou o Richard</h1>
 
 <p align="center">
-  Estudante de Engenharia de Software em <b>Toledo, PR — Brasil</b> 🇧🇷<br>
-  Desenvolvedor back-end Java em formação, com foco em fundamentos sólidos e boas práticas de engenharia.
+  <b>Desenvolvedor Back-end Java</b> | Spring Boot · PostgreSQL · Concorrência<br>
+  Estudante do 3º período de Engenharia de Software · Toledo, PR — Brasil 🇧🇷
 </p>
 
 <p align="center">
