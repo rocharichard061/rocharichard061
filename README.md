@@ -2,7 +2,7 @@
 
 <p align="center">
   Estudante de Engenharia de Software em <b>Toledo, PR — Brasil</b> 🇧🇷<br>
-  Desenvolvedor back-end Java em formação, construindo sistemas de alta concorrência em Java puro.
+  Desenvolvedor back-end Java em formação, com foco em fundamentos sólidos e boas práticas de engenharia.
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@
 ### 🚀 O que estou construindo
 
 **[⚡ Surge Engine](https://github.com/rocharichard061/surge-engine)** · ![status](https://img.shields.io/badge/status-em_desenvolvimento-F59E0B?style=flat-square)<br>
-Motor de vendas de alta concorrência em **Java 21 puro**, sem frameworks. Pedidos, estoque e carteira de clientes construídos do zero, pensado para aguentar milhares de compras simultâneas sem vender o mesmo item duas vezes.
+Projeto de estudo em **Java 21 puro**, sem frameworks, para consolidar minha base na linguagem antes de partir para o Spring. Um motor de vendas com pedidos, estoque e carteira de clientes construídos do zero, pensado para aguentar milhares de compras simultâneas sem vender o mesmo item duas vezes.
 
 **[💻 Portfolio](https://github.com/rocharichard061/Portfolio)**<br>
 Portfólio pessoal feito com React e TypeScript, com meus projetos e estudos de caso.
